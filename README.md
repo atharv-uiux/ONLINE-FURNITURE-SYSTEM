@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Furniture Store Management System
 
 A complete, responsive, full-featured furniture e-commerce website with admin panel built using PHP, MySQL, Bootstrap 5, and JavaScript.
@@ -203,3 +204,7 @@ For issues or questions, please contact support.
 
 **Created**: April 2026
 **Version**: 1.0.0
+=======
+# ONLINE-FURNITURE-SYSTEM
+Online Furniture Shopping System
+>>>>>>> f7a339964d1d48cfe0173abecb4d69eeb5e736ec
